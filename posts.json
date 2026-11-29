@@ -2193,5 +2193,63 @@
         "busca": "tabua de corte"
       }
     ]
+  },
+  {
+    "slug": "palmier-de-canela-air-fryer",
+    "publicado": "2026-11-29",
+    "titulo": "Folhadinho de canela (palmier) na air fryer",
+    "resumo": "Massa folhada com açúcar e canela enrolada em espiral, que sai da air fryer dourada, leve e crocante em 20 minutos.",
+    "emoji": "🥐",
+    "cor": "#fbeedb",
+    "chave": [
+      "massa folhada",
+      "açúcar|açúcar mascavo",
+      "canela"
+    ],
+    "opc": [
+      "manteiga",
+      "açúcar de confeiteiro"
+    ],
+    "tags": [
+      "airfryer",
+      "doce"
+    ],
+    "tempo": "20 min",
+    "porcoes": "12 unidades",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "1 folha de massa folhada pronta (cerca de 250 g), em temperatura ambiente",
+      "4 colheres (sopa) de açúcar ou açúcar mascavo",
+      "2 colheres (chá) de canela em pó",
+      "1 colher (sopa) de manteiga derretida",
+      "Açúcar de confeiteiro para polvilhar (opcional)"
+    ],
+    "passos": [
+      "Misture o açúcar com a canela em um pratinho.",
+      "Abra a massa folhada numa superfície limpa, pincele com a manteiga derretida e espalhe metade do açúcar com canela.",
+      "Dobre as duas pontas maiores em direção ao centro, até se encontrarem. Pincele de novo com manteiga, polvilhe o restante do açúcar e dobre ao meio, formando um rolo achatado.",
+      "Leve ao congelador por 5 minutos para firmar e facilitar o corte.",
+      "Corte fatias de cerca de 1,5 cm. Pré-aqueça a air fryer a 180 °C por 3 minutos.",
+      "Disponha as fatias sobre papel manteiga próprio para air fryer, com espaço entre elas, e asse por 5 minutos.",
+      "Vire os folhadinhos e asse por mais 3 a 4 minutos, até ficarem bem dourados. Deixe amornar e polvilhe açúcar de confeiteiro."
+    ],
+    "dica": "Asse em duas levas para não encostar um folhadinho no outro: a massa cresce bastante e precisa de espaço para ficar crocante.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Dá o dourado e a crocância da massa folhada sem forno",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Papel manteiga para air fryer",
+        "nota": "Evita que o açúcar grude na cesta",
+        "busca": "papel manteiga para air fryer"
+      },
+      {
+        "nome": "Pincel culinário",
+        "nota": "Para espalhar a manteiga por igual",
+        "busca": "pincel culinario"
+      }
+    ]
   }
 ]
