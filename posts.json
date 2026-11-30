@@ -2251,5 +2251,65 @@
         "busca": "pincel culinario"
       }
     ]
+  },
+  {
+    "slug": "quesadilla-de-frango-frigideira",
+    "publicado": "2026-11-30",
+    "titulo": "Quesadilla de frango com queijo na frigideira",
+    "resumo": "Tortilha dourada e crocante recheada com frango desfiado e queijo derretido, pronta em 15 minutos na frigideira.",
+    "emoji": "🌮",
+    "cor": "#fdf0d5",
+    "chave": [
+      "tortilha|massa de wrap",
+      "frango desfiado",
+      "queijo mussarela|queijo prato"
+    ],
+    "opc": [
+      "milho",
+      "pimentão",
+      "cheiro-verde"
+    ],
+    "tags": [
+      "frigideira",
+      "salgado"
+    ],
+    "tempo": "15 min",
+    "porcoes": "2 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "2 tortilhas ou massas de wrap grandes",
+      "1 xícara (chá) de frango cozido e desfiado",
+      "1 xícara (chá) de queijo mussarela ou prato ralado",
+      "2 colheres (sopa) de milho verde escorrido (opcional)",
+      "1 colher (sopa) de cheiro-verde picado (opcional)",
+      "1 colher (chá) de manteiga ou azeite",
+      "Sal e pimenta-do-reino a gosto"
+    ],
+    "passos": [
+      "Tempere o frango desfiado com uma pitada de sal e pimenta e misture com o milho e o cheiro-verde.",
+      "Aqueça a frigideira antiaderente em fogo médio e unte com um pouco da manteiga.",
+      "Coloque uma tortilha na frigideira, espalhe metade do queijo sobre toda a superfície, distribua o frango e cubra com o restante do queijo.",
+      "Tampe com a outra tortilha e pressione de leve com a espátula.",
+      "Doure por 2 a 3 minutos, vire com cuidado e doure o outro lado por mais 2 minutos, até o queijo derreter e a massa ficar crocante.",
+      "Retire, deixe descansar 1 minuto e corte em triângulos. Sirva quente."
+    ],
+    "dica": "Use o frango já cozido e bem escorrido: se estiver úmido, a tortilha amolece e não fica crocante. Fogo médio evita queimar a massa antes de o queijo derreter.",
+    "produtos": [
+      {
+        "nome": "Frigideira antiaderente",
+        "nota": "Doura a tortilha por igual sem precisar de muita gordura",
+        "busca": "frigideira antiaderente"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Ajuda a virar a quesadilla sem rasgar a massa",
+        "busca": "espatula de silicone"
+      },
+      {
+        "nome": "Pegador de cozinha",
+        "nota": "Facilita virar e servir sem se queimar",
+        "busca": "pegador de cozinha"
+      }
+    ]
   }
 ]
