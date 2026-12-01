@@ -2311,5 +2311,69 @@
         "busca": "pegador de cozinha"
       }
     ]
+  },
+  {
+    "slug": "almondegas-de-frango-air-fryer",
+    "publicado": "2026-12-01",
+    "titulo": "Almôndegas de frango crocantes na air fryer",
+    "resumo": "Bolinhas de frango moído douradas por fora e suculentas por dentro, prontas em 20 minutos na air fryer.",
+    "emoji": "🍢",
+    "cor": "#fde8d7",
+    "chave": [
+      "frango moído",
+      "farinha de rosca|aveia",
+      "ovo"
+    ],
+    "opc": [
+      "cebola",
+      "alho",
+      "cheiro-verde",
+      "queijo ralado"
+    ],
+    "tags": [
+      "airfryer",
+      "salgado"
+    ],
+    "tempo": "20 min",
+    "porcoes": "3 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "500 g de frango moído",
+      "1 ovo",
+      "4 colheres (sopa) de farinha de rosca",
+      "1/2 cebola pequena ralada",
+      "1 dente de alho amassado",
+      "2 colheres (sopa) de queijo parmesão ralado (opcional)",
+      "1 colher (sopa) de cheiro-verde picado",
+      "1 colher (chá) de sal",
+      "Pimenta-do-reino a gosto",
+      "Azeite em spray ou 1 colher (chá) de azeite para pincelar"
+    ],
+    "passos": [
+      "Em uma tigela, misture o frango moído, o ovo, a farinha de rosca, a cebola, o alho, o queijo, o cheiro-verde, o sal e a pimenta até a massa ficar homogênea.",
+      "Com as mãos úmidas, modele bolinhas de cerca de 3 cm (uma colher de sopa cheia de massa cada).",
+      "Pré-aqueça a air fryer a 200 °C por 3 minutos.",
+      "Pincele as almôndegas com um fio de azeite e distribua na cesta sem encostar umas nas outras.",
+      "Asse a 200 °C por 10 a 12 minutos, virando na metade do tempo, até ficarem douradas.",
+      "Confira se o interior atingiu 74 °C (ou se o centro não está rosado) antes de servir. Sirva quente, com molho ou arroz."
+    ],
+    "dica": "Não amasse demais a mistura e deixe-a descansar 10 minutos na geladeira: as almôndegas ficam mais firmes e suculentas. Asse em duas levas se a cesta ficar cheia, para dourar por igual.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Doura as almôndegas com pouquíssimo óleo",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Termômetro culinário",
+        "nota": "Garante que o frango chegue com segurança aos 74 °C",
+        "busca": "termometro culinario"
+      },
+      {
+        "nome": "Pincel culinário",
+        "nota": "Espalha o azeite de forma uniforme sem exagerar",
+        "busca": "pincel culinario"
+      }
+    ]
   }
 ]
