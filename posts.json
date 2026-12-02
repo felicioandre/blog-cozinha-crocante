@@ -2375,5 +2375,62 @@
         "busca": "pincel culinario"
       }
     ]
+  },
+  {
+    "slug": "cocada-cremosa-frigideira",
+    "publicado": "2026-12-02",
+    "titulo": "Cocada cremosa de colher na frigideira",
+    "resumo": "Doce de coco cremoso feito com 3 ingredientes em 15 minutos na frigideira, perfeito para comer de colher.",
+    "emoji": "🥥",
+    "cor": "#f3ede3",
+    "chave": [
+      "leite condensado",
+      "coco ralado",
+      "leite de coco|leite"
+    ],
+    "opc": [
+      "manteiga",
+      "canela",
+      "raspas de limão"
+    ],
+    "tags": [
+      "frigideira",
+      "doce"
+    ],
+    "tempo": "15 min",
+    "porcoes": "4 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "1 lata de leite condensado (395 g)",
+      "1 pacote de coco ralado sem açúcar (100 g)",
+      "200 ml de leite de coco (ou leite integral)",
+      "1 colher (chá) de manteiga",
+      "Canela em pó ou raspas de limão para finalizar (opcional)"
+    ],
+    "passos": [
+      "Em uma frigideira funda antiaderente, coloque o leite condensado, o leite de coco, o coco ralado e a manteiga.",
+      "Leve ao fogo baixo a médio e mexa sem parar com uma espátula de silicone.",
+      "Cozinhe por 8 a 10 minutos, até o doce engrossar e começar a soltar do fundo da frigideira.",
+      "Desligue o fogo e passe para taças ou potinhos.",
+      "Deixe amornar por 10 minutos, polvilhe canela ou raspas de limão e sirva morno ou gelado."
+    ],
+    "dica": "Mexa sempre, raspando o fundo, para não grudar nem queimar. Depois de gelada por 1 hora, a cocada firma e fica ótima para enrolar em bolinhas.",
+    "produtos": [
+      {
+        "nome": "Frigideira funda antiaderente",
+        "nota": "O doce não gruda e cozinha por igual",
+        "busca": "frigideira funda"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Raspa bem o fundo e não risca o antiaderente",
+        "busca": "espatula de silicone"
+      },
+      {
+        "nome": "Ralador",
+        "nota": "Para as raspas de limão e o toque final",
+        "busca": "ralador"
+      }
+    ]
   }
 ]
