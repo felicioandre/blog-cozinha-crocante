@@ -2432,5 +2432,61 @@
         "busca": "ralador"
       }
     ]
+  },
+  {
+    "slug": "sequilhos-de-leite-condensado-air-fryer",
+    "publicado": "2026-12-03",
+    "titulo": "Sequilhos de leite condensado na air fryer",
+    "resumo": "Biscoitinhos que derretem na boca, feitos com 3 ingredientes e prontos em cerca de 35 minutos na air fryer.",
+    "emoji": "🍪",
+    "cor": "#fcf1d6",
+    "chave": [
+      "amido de milho",
+      "leite condensado",
+      "manteiga|margarina"
+    ],
+    "opc": [
+      "raspas de limão",
+      "coco ralado"
+    ],
+    "tags": [
+      "airfryer",
+      "doce"
+    ],
+    "tempo": "35 min",
+    "porcoes": "30 unidades",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "2 e 1/2 xícaras (chá) de amido de milho (cerca de 300 g)",
+      "1/2 lata de leite condensado (cerca de 200 g)",
+      "100 g de manteiga ou margarina em temperatura ambiente",
+      "Raspas de 1 limão (opcional)"
+    ],
+    "passos": [
+      "Em uma tigela, misture o leite condensado, a manteiga e as raspas de limão até formar um creme.",
+      "Acrescente o amido de milho aos poucos, misturando com as mãos, até a massa ficar lisa e desgrudar dos dedos.",
+      "Faça bolinhas do tamanho de uma noz e achate de leve com um garfo.",
+      "Preaqueça a air fryer a 150 °C por 3 minutos e forre o cesto com papel manteiga, deixando espaços para o ar circular.",
+      "Asse em levas, sem encostar um no outro, por 7 a 9 minutos, até o fundo começar a dourar e o topo continuar claro.",
+      "Deixe esfriar completamente antes de mexer, pois os sequilhos saem macios e firmam ao esfriar."
+    ],
+    "dica": "Se a massa esfarelar, junte 1 colher (chá) de leite; se grudar nas mãos, acrescente um pouco mais de amido. Guarde em pote bem fechado.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Assa os biscoitos sem ligar o forno",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Papel manteiga para air fryer",
+        "nota": "Os sequilhos não grudam no cesto",
+        "busca": "papel manteiga para air fryer"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Ajuda a misturar o creme e raspar a tigela",
+        "busca": "espatula de silicone"
+      }
+    ]
   }
 ]
