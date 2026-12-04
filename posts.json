@@ -2488,5 +2488,66 @@
         "busca": "espatula de silicone"
       }
     ]
+  },
+  {
+    "slug": "couve-flor-com-parmesao-air-fryer",
+    "publicado": "2026-12-04",
+    "titulo": "Couve-flor crocante com parmesão na air fryer",
+    "resumo": "Floretes dourados com casquinha de parmesão e páprica, um petisco ou acompanhamento pronto em cerca de 25 minutos.",
+    "emoji": "🥦",
+    "cor": "#f4f1dc",
+    "chave": [
+      "couve-flor",
+      "queijo parmesão"
+    ],
+    "opc": [
+      "farinha de rosca",
+      "páprica",
+      "alho em pó",
+      "limão"
+    ],
+    "tags": [
+      "airfryer",
+      "salgado"
+    ],
+    "tempo": "25 min",
+    "porcoes": "3 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "1 couve-flor pequena separada em floretes (cerca de 500 g)",
+      "2 colheres (sopa) de azeite",
+      "4 colheres (sopa) de queijo parmesão ralado",
+      "2 colheres (sopa) de farinha de rosca",
+      "1 colher (chá) de páprica",
+      "1/2 colher (chá) de alho em pó",
+      "Sal e pimenta-do-reino a gosto",
+      "Gotas de limão para servir (opcional)"
+    ],
+    "passos": [
+      "Lave os floretes, seque muito bem e corte os maiores ao meio para ficarem do mesmo tamanho.",
+      "Em uma tigela, misture a couve-flor com o azeite, a páprica, o alho em pó, a pimenta e uma pitada de sal.",
+      "Preaqueça a air fryer a 190 °C por 3 minutos e coloque os floretes no cesto, sem amontoar (faça em duas levas se precisar).",
+      "Asse por 10 minutos, sacudindo o cesto na metade do tempo.",
+      "Polvilhe o parmesão misturado com a farinha de rosca, mexa com cuidado e asse por mais 4 a 6 minutos, até dourar.",
+      "Sirva na hora, com gotas de limão se quiser."
+    ],
+    "dica": "Secar bem a couve-flor é o que garante a crocância. O parmesão já é salgado, então vá com calma no sal.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Doura a couve-flor com pouco óleo",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Tábua de corte",
+        "nota": "Facilita separar e cortar os floretes",
+        "busca": "tabua de corte"
+      },
+      {
+        "nome": "Pegador de cozinha",
+        "nota": "Para virar e servir sem desmanchar",
+        "busca": "pegador de cozinha"
+      }
+    ]
   }
 ]
