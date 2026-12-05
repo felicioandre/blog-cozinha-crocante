@@ -2549,5 +2549,66 @@
         "busca": "pegador de cozinha"
       }
     ]
+  },
+  {
+    "slug": "farofa-de-ovos-com-bacon-frigideira",
+    "publicado": "2026-12-05",
+    "titulo": "Farofa de ovos com bacon na frigideira",
+    "resumo": "Farofa úmida e saborosa, com bacon douradinho e ovos mexidos, pronta em cerca de 20 minutos para acompanhar o arroz com feijão ou o churrasco.",
+    "emoji": "🥓",
+    "cor": "#fbeed5",
+    "chave": [
+      "farinha de mandioca|farinha de milho",
+      "ovo",
+      "bacon|calabresa"
+    ],
+    "opc": [
+      "cebola",
+      "alho",
+      "manteiga",
+      "cheiro-verde"
+    ],
+    "tags": [
+      "frigideira",
+      "salgado"
+    ],
+    "tempo": "20 min",
+    "porcoes": "4 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "1 xícara (chá) de farinha de mandioca torrada",
+      "3 ovos",
+      "100 g de bacon em cubinhos",
+      "1 cebola pequena picada",
+      "1 dente de alho picado",
+      "1 colher (sopa) de manteiga",
+      "2 colheres (sopa) de cheiro-verde picado",
+      "Sal e pimenta-do-reino a gosto"
+    ],
+    "passos": [
+      "Aqueça a frigideira em fogo médio e frite o bacon na própria gordura por cerca de 5 minutos, mexendo, até dourar.",
+      "Junte a manteiga e a cebola e refogue por 3 minutos; acrescente o alho e mexa por mais 30 segundos.",
+      "Afaste o refogado para o lado, quebre os ovos na frigideira, tempere com uma pitada de sal e mexa até ficarem firmes e totalmente cozidos.",
+      "Misture os ovos com o refogado, abaixe o fogo e adicione a farinha aos poucos, mexendo sempre.",
+      "Deixe tostar por 3 a 4 minutos, acerte o sal e a pimenta, desligue, junte o cheiro-verde e sirva."
+    ],
+    "dica": "Prove antes de salgar, porque o bacon já tem bastante sal. Para uma farofa mais úmida, use um pouco mais de manteiga ou menos farinha.",
+    "produtos": [
+      {
+        "nome": "Frigideira funda",
+        "nota": "Dá espaço para mexer a farofa sem derrubar",
+        "busca": "frigideira funda"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Mexe os ovos sem riscar a frigideira",
+        "busca": "espatula de silicone"
+      },
+      {
+        "nome": "Tábua de corte",
+        "nota": "Para picar o bacon e os temperos",
+        "busca": "tabua de corte"
+      }
+    ]
   }
 ]
