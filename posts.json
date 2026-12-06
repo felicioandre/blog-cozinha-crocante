@@ -2610,5 +2610,67 @@
         "busca": "tabua de corte"
       }
     ]
+  },
+  {
+    "slug": "crepe-de-chocolate-com-morango-frigideira",
+    "publicado": "2026-12-06",
+    "titulo": "Crepe de chocolate com morango na frigideira",
+    "resumo": "Crepe fininho de massa feita no liquidificador, recheado com chocolate derretido e morangos frescos, pronto em 20 minutos.",
+    "emoji": "🍓",
+    "cor": "#fde0e4",
+    "chave": [
+      "farinha de trigo",
+      "leite",
+      "ovo",
+      "chocolate|creme de avelã",
+      "morango"
+    ],
+    "opc": [
+      "manteiga",
+      "açúcar",
+      "sal"
+    ],
+    "tags": [
+      "frigideira",
+      "doce"
+    ],
+    "tempo": "20 min",
+    "porcoes": "4 crepes",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "1 xícara (chá) de farinha de trigo",
+      "1 xícara (chá) de leite",
+      "1 ovo",
+      "1 colher (sopa) de açúcar",
+      "1 colher (sopa) de manteiga derretida, mais um pouco para untar",
+      "1 pitada de sal",
+      "100 g de chocolate ao leite picado (ou 4 colheres de sopa de creme de avelã)",
+      "8 morangos fatiados"
+    ],
+    "passos": [
+      "Bata no liquidificador a farinha, o leite, o ovo, o açúcar, a manteiga derretida e o sal até ficar uma massa lisa e líquida.",
+      "Aqueça uma frigideira antiaderente em fogo médio e unte de leve com manteiga.",
+      "Coloque uma concha pequena de massa e incline a frigideira para espalhar bem fininho. Cozinhe por cerca de 1 minuto, até as bordas soltarem.",
+      "Vire e cozinhe por mais 30 segundos. Repita com o restante da massa, untando a frigideira de vez em quando.",
+      "Recheie cada crepe com chocolate picado (ele derrete com o calor) ou creme de avelã, junte os morangos, dobre e sirva morno."
+    ],
+    "dica": "Se o primeiro crepe sair grosso, acrescente um pouco de leite à massa. Deixar a massa descansar 5 minutos deixa o crepe mais macio.",
+    "produtos": [
+      {
+        "nome": "Frigideira antiaderente",
+        "nota": "Os crepes soltam fácil sem grudar",
+        "busca": "frigideira antiaderente"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Vira o crepe fininho sem rasgar",
+        "busca": "espatula de silicone"
+      },
+      {
+        "nome": "Tábua de corte",
+        "nota": "Para fatiar os morangos e picar o chocolate",
+        "busca": "tabua de corte"
+      }
+    ]
   }
 ]
