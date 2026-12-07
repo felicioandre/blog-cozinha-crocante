@@ -2672,5 +2672,69 @@
         "busca": "tabua de corte"
       }
     ]
+  },
+  {
+    "slug": "bolinho-de-chuva-air-fryer",
+    "publicado": "2026-12-07",
+    "titulo": "Bolinho de chuva assado na air fryer",
+    "resumo": "Bolinhos fofos passados no açúcar com canela, sem fritura e sem óleo, prontos em 20 minutos.",
+    "emoji": "🍩",
+    "cor": "#fdecc8",
+    "chave": [
+      "farinha de trigo",
+      "leite",
+      "ovo",
+      "açúcar",
+      "fermento em pó"
+    ],
+    "opc": [
+      "canela",
+      "manteiga",
+      "sal"
+    ],
+    "tags": [
+      "airfryer",
+      "doce"
+    ],
+    "tempo": "20 min",
+    "porcoes": "12 bolinhos",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "1 xícara (chá) de farinha de trigo",
+      "1/2 xícara (chá) de leite",
+      "1 ovo",
+      "2 colheres (sopa) de açúcar",
+      "1 colher (sopa) de manteiga derretida",
+      "1 colher (chá) de fermento em pó",
+      "1 pitada de sal",
+      "Para passar: 3 colheres (sopa) de açúcar misturadas com 1 colher (chá) de canela em pó",
+      "Manteiga derretida para pincelar"
+    ],
+    "passos": [
+      "Misture o ovo, o leite, o açúcar, a manteiga derretida e o sal até ficar homogêneo.",
+      "Junte a farinha e o fermento e mexa só até formar uma massa grossa, sem grumos grandes.",
+      "Preaqueça a air fryer a 180 °C por 3 minutos. Forre o cesto com papel manteiga ou use forminhas de silicone.",
+      "Coloque colheradas de massa (cerca de 1 colher de sopa cheia), deixando espaço entre elas para crescerem.",
+      "Asse a 180 °C por 10 a 12 minutos, até dourar e o palito sair limpo.",
+      "Pincele os bolinhos ainda quentes com manteiga derretida e passe na mistura de açúcar com canela. Sirva morno."
+    ],
+    "dica": "Não bata a massa demais depois de colocar a farinha: mexer pouco deixa o bolinho mais fofo. Asse em duas levas se o cesto for pequeno.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Assa os bolinhos por igual, sem fritura",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Forma de silicone",
+        "nota": "Forminhas que não grudam e facilitam tirar os bolinhos",
+        "busca": "forma de silicone"
+      },
+      {
+        "nome": "Pincel culinário",
+        "nota": "Para pincelar a manteiga antes do açúcar com canela",
+        "busca": "pincel culinario"
+      }
+    ]
   }
 ]
