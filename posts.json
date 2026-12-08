@@ -2736,5 +2736,64 @@
         "busca": "pincel culinario"
       }
     ]
+  },
+  {
+    "slug": "pao-de-queijo-air-fryer",
+    "publicado": "2026-12-08",
+    "titulo": "Pão de queijo na air fryer",
+    "resumo": "Pão de queijo de polvilho escaldado, casquinha crocante e miolo puxa-puxa, assado na air fryer em 30 minutos.",
+    "emoji": "🧀",
+    "cor": "#fff0c2",
+    "chave": [
+      "polvilho doce",
+      "leite",
+      "ovo",
+      "queijo minas|queijo parmesão"
+    ],
+    "opc": [
+      "óleo",
+      "sal"
+    ],
+    "tags": [
+      "airfryer",
+      "salgado"
+    ],
+    "tempo": "30 min",
+    "porcoes": "16 unidades",
+    "nivel": "Médio",
+    "ingredientes": [
+      "1 e 1/2 xícara (chá) de polvilho doce",
+      "1/2 xícara (chá) de leite",
+      "1/3 xícara (chá) de óleo",
+      "1 ovo",
+      "1 xícara (chá) de queijo minas padrão ou parmesão ralado",
+      "1 colher (chá) de sal"
+    ],
+    "passos": [
+      "Leve ao fogo o leite, o óleo e o sal até começar a ferver.",
+      "Coloque o polvilho em uma tigela e despeje a mistura quente por cima, mexendo com uma colher até formar uma massa esfarelada. Deixe amornar por 5 minutos.",
+      "Junte o ovo e o queijo ralado e amasse bem até a massa ficar lisa e soltar das mãos.",
+      "Unte as mãos com um pouco de óleo e faça bolinhas do tamanho de uma noz.",
+      "Preaqueça a air fryer a 180 °C por 3 minutos e forre o cesto com papel manteiga, deixando espaço entre as bolinhas.",
+      "Asse a 180 °C por 12 a 15 minutos, até dourar e crescer. Sirva quente."
+    ],
+    "dica": "Se a massa ficar muito mole para enrolar, acrescente 1 colher (sopa) de polvilho; se ficar seca, 1 colher (sopa) de leite. Asse em duas levas para as bolinhas não grudarem.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Doura por fora e deixa o miolo macio",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Papel manteiga para air fryer",
+        "nota": "Evita que o pão de queijo grude no cesto",
+        "busca": "papel manteiga para air fryer"
+      },
+      {
+        "nome": "Ralador",
+        "nota": "Para ralar o queijo na hora",
+        "busca": "ralador"
+      }
+    ]
   }
 ]
