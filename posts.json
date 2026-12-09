@@ -2795,5 +2795,58 @@
         "busca": "ralador"
       }
     ]
+  },
+  {
+    "slug": "arroz-doce-rapido-frigideira",
+    "publicado": "2026-12-09",
+    "titulo": "Arroz doce rápido com arroz cozido",
+    "resumo": "Aproveite o arroz que sobrou: em 15 minutos vira um arroz doce cremoso com canela.",
+    "emoji": "🍚",
+    "cor": "#fff0d1",
+    "chave": [
+      "arroz cozido",
+      "leite",
+      "leite condensado",
+      "canela"
+    ],
+    "opc": [
+      "cravo",
+      "coco ralado"
+    ],
+    "tags": [
+      "frigideira",
+      "doce"
+    ],
+    "tempo": "15 min",
+    "porcoes": "4 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "2 xícaras (chá) de arroz branco já cozido",
+      "2 xícaras (chá) de leite",
+      "1/2 lata de leite condensado (cerca de 200 g)",
+      "1 colher (sopa) de manteiga",
+      "1 pau de canela (ou 1 colher de chá de canela em pó)",
+      "1 pitada de sal",
+      "Canela em pó para polvilhar"
+    ],
+    "passos": [
+      "Na frigideira funda, coloque o arroz, o leite, o pau de canela e o sal e leve ao fogo médio.",
+      "Cozinhe por 6 a 8 minutos, mexendo de vez em quando, até o leite reduzir e o arroz ficar macio.",
+      "Baixe o fogo, junte o leite condensado e a manteiga e mexa por mais 3 a 4 minutos, até ficar cremoso.",
+      "Retire o pau de canela, passe para tigelinhas e polvilhe canela em pó. Sirva morno ou gelado; ao esfriar ele engrossa."
+    ],
+    "dica": "Se o arroz doce engrossar demais depois de pronto, misture 2 a 3 colheres (sopa) de leite e aqueça por 1 minuto. Guarde na geladeira por até 3 dias.",
+    "produtos": [
+      {
+        "nome": "Frigideira funda",
+        "nota": "Cabe bem o arroz com o leite sem derramar",
+        "busca": "frigideira funda"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Mexe sem riscar nem grudar no fundo",
+        "busca": "espatula de silicone"
+      }
+    ]
   }
 ]
