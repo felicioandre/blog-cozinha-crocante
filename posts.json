@@ -2848,5 +2848,62 @@
         "busca": "espatula de silicone"
       }
     ]
+  },
+  {
+    "slug": "cuscuz-com-ovo-e-queijo-frigideira",
+    "publicado": "2026-12-10",
+    "titulo": "Cuscuz com ovo e queijo coalho na frigideira",
+    "resumo": "Cuscuz soltinho feito sem cuscuzeira, com ovo mexido e queijo coalho dourado, pronto em 25 minutos.",
+    "emoji": "🌽",
+    "cor": "#fff3c4",
+    "chave": [
+      "flocão de milho|flocos de milho",
+      "ovo",
+      "queijo coalho|queijo mussarela"
+    ],
+    "opc": [
+      "cebola",
+      "tomate",
+      "cheiro-verde",
+      "calabresa"
+    ],
+    "tags": [
+      "frigideira",
+      "salgado"
+    ],
+    "tempo": "25 min",
+    "porcoes": "2 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "1 xícara (chá) de flocão de milho",
+      "1/2 xícara (chá) de água, mais 3 colheres (sopa) para o cozimento",
+      "1/4 colher (chá) de sal",
+      "150 g de queijo coalho em cubos",
+      "3 ovos",
+      "1/2 cebola picada",
+      "1 tomate pequeno picado, sem sementes",
+      "1 colher (sopa) de manteiga",
+      "Cheiro-verde a gosto"
+    ],
+    "passos": [
+      "Em uma tigela, misture o flocão, o sal e 1/2 xícara de água. Deixe hidratar por 10 minutos.",
+      "Enquanto isso, aqueça a frigideira antiaderente em fogo médio e doure os cubos de queijo coalho por 2 a 3 minutos. Reserve.",
+      "Na mesma frigideira, derreta metade da manteiga, refogue a cebola e o tomate por 2 minutos, junte os ovos e mexa até ficarem totalmente firmes. Reserve.",
+      "Derreta o restante da manteiga, espalhe o flocão hidratado sem apertar, regue com as 3 colheres de água e tampe. Cozinhe em fogo baixo por 6 a 8 minutos, mexendo na metade do tempo.",
+      "Volte os ovos e o queijo para a frigideira, misture delicadamente, finalize com cheiro-verde e sirva quente."
+    ],
+    "dica": "O cuscuz está no ponto quando fica macio e com cheiro de milho cozido. Se ainda estiver seco ou duro, pingue mais 1 a 2 colheres (sopa) de água, tampe e espere 2 minutos.",
+    "produtos": [
+      {
+        "nome": "Frigideira antiaderente",
+        "nota": "Doura o queijo coalho sem grudar",
+        "busca": "frigideira antiaderente"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Mexe os ovos e o cuscuz sem riscar o fundo",
+        "busca": "espatula de silicone"
+      }
+    ]
   }
 ]
