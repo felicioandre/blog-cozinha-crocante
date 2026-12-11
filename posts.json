@@ -2905,5 +2905,65 @@
         "busca": "espatula de silicone"
       }
     ]
+  },
+  {
+    "slug": "queijadinha-de-coco-air-fryer",
+    "publicado": "2026-12-11",
+    "titulo": "Queijadinha de coco na air fryer",
+    "resumo": "Douradinha por fora e cremosa por dentro, com coco, queijo e leite condensado, tudo misturado em uma tigela só.",
+    "emoji": "🍮",
+    "cor": "#fff0c2",
+    "chave": [
+      "coco ralado",
+      "leite condensado",
+      "ovo",
+      "queijo parmesão|queijo meia cura"
+    ],
+    "opc": [
+      "manteiga",
+      "farinha de trigo",
+      "essência de baunilha"
+    ],
+    "tags": [
+      "airfryer",
+      "doce"
+    ],
+    "tempo": "30 min",
+    "porcoes": "10 unidades",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "1 lata (395 g) de leite condensado",
+      "100 g de coco ralado seco sem açúcar",
+      "2 ovos",
+      "50 g de queijo parmesão ou meia cura ralado",
+      "1 colher (sopa) de manteiga derretida, mais um pouco para untar",
+      "1 colher (sopa) de farinha de trigo",
+      "1 colher (chá) de essência de baunilha (opcional)"
+    ],
+    "passos": [
+      "Em uma tigela, bata os ovos com um garfo e misture o leite condensado, a manteiga e a baunilha.",
+      "Junte o coco, o queijo e a farinha e mexa até ficar uma massa úmida e homogênea. Deixe descansar por 5 minutos para o coco hidratar.",
+      "Preaqueça a air fryer a 160 °C por 3 minutos. Unte as forminhas de silicone e preencha até 3/4 da altura.",
+      "Asse em levas, sem amontoar, por 12 a 15 minutos, até dourar por cima e o centro ficar firme.",
+      "Espere amornar por 10 minutos antes de desenformar."
+    ],
+    "dica": "Se o topo dourar antes de o centro firmar, baixe para 150 °C e deixe mais 3 minutos. Guarde na geladeira por até 3 dias.",
+    "produtos": [
+      {
+        "nome": "Forma de silicone",
+        "nota": "Forminhas individuais que desenformam sem quebrar",
+        "busca": "forma de silicone"
+      },
+      {
+        "nome": "Ralador",
+        "nota": "Para ralar o queijo na hora",
+        "busca": "ralador"
+      },
+      {
+        "nome": "Air fryer",
+        "nota": "Assa a queijadinha sem precisar ligar o forno",
+        "busca": "air fryer"
+      }
+    ]
   }
 ]
