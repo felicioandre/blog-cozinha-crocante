@@ -2965,5 +2965,70 @@
         "busca": "air fryer"
       }
     ]
+  },
+  {
+    "slug": "frango-xadrez-frigideira",
+    "publicado": "2026-12-12",
+    "titulo": "Frango xadrez de frigideira",
+    "resumo": "Cubos de frango dourados com pimentão, cebola e molho de shoyu encorpado, prontos em uma frigideira só.",
+    "emoji": "🥡",
+    "cor": "#ffe3c2",
+    "chave": [
+      "peito de frango",
+      "pimentão",
+      "cebola",
+      "shoyu"
+    ],
+    "opc": [
+      "alho",
+      "amido de milho",
+      "amendoim",
+      "cebolinha"
+    ],
+    "tags": [
+      "frigideira",
+      "salgado"
+    ],
+    "tempo": "25 min",
+    "porcoes": "3 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "500 g de peito de frango em cubos de 2 cm",
+      "1 pimentão verde pequeno em quadrados",
+      "1 pimentão vermelho pequeno em quadrados",
+      "1 cebola média em pedaços grandes",
+      "2 dentes de alho picados",
+      "4 colheres (sopa) de shoyu",
+      "1 colher (sopa) de amido de milho",
+      "1/2 xícara (120 ml) de água",
+      "2 colheres (sopa) de óleo",
+      "Sal e pimenta-do-reino a gosto",
+      "Amendoim torrado sem sal e cebolinha para finalizar (opcional)"
+    ],
+    "passos": [
+      "Tempere o frango com pouco sal e pimenta-do-reino. Em um copo, dissolva o amido na água fria e misture o shoyu.",
+      "Aqueça 1 colher de óleo na frigideira em fogo alto e doure o frango por 6 a 8 minutos, sem mexer demais, até cozinhar por dentro (74 °C). Reserve em um prato limpo.",
+      "Na mesma frigideira, coloque o restante do óleo e refogue a cebola e os pimentões por 3 a 4 minutos, para ficarem ainda firmes. Junte o alho e mexa por 30 segundos.",
+      "Volte o frango, mexa o molho novamente e despeje na frigideira. Cozinhe em fogo médio por 1 a 2 minutos, mexendo, até engrossar e brilhar.",
+      "Prove o sal, salpique o amendoim e a cebolinha e sirva com arroz."
+    ],
+    "dica": "Se a frigideira for pequena, doure o frango em duas levas: amontoado ele solta água e não pega cor.",
+    "produtos": [
+      {
+        "nome": "Frigideira funda",
+        "nota": "Espaço de sobra para saltear sem derrubar",
+        "busca": "frigideira funda"
+      },
+      {
+        "nome": "Tábua de corte",
+        "nota": "Base firme para cortar o frango e os legumes",
+        "busca": "tabua de corte"
+      },
+      {
+        "nome": "Termômetro culinário",
+        "nota": "Confirma os 74 °C do frango sem precisar adivinhar",
+        "busca": "termometro culinario"
+      }
+    ]
   }
 ]
