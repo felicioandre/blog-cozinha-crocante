@@ -3087,5 +3087,64 @@
         "busca": "batedor fouet"
       }
     ]
+  },
+  {
+    "slug": "paozinho-de-iogurte-air-fryer",
+    "publicado": "2026-12-13",
+    "titulo": "Pãozinho de iogurte na air fryer",
+    "resumo": "Pão macio por dentro e douradinho por fora, sem fermento biológico e sem esperar crescer.",
+    "emoji": "🍞",
+    "cor": "#ffe8c4",
+    "chave": [
+      "farinha de trigo",
+      "iogurte natural"
+    ],
+    "opc": [
+      "azeite",
+      "ovo|leite",
+      "gergelim",
+      "orégano"
+    ],
+    "tags": [
+      "airfryer",
+      "salgado"
+    ],
+    "tempo": "25 min",
+    "porcoes": "6 pãezinhos",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "2 xícaras (240 g) de farinha de trigo, mais um pouco para modelar",
+      "1 xícara (240 g) de iogurte natural integral sem açúcar",
+      "1 colher (sopa) de fermento químico em pó",
+      "1/2 colher (chá) de sal",
+      "1 colher (sopa) de azeite",
+      "1 gema ou 1 colher (sopa) de leite para pincelar",
+      "Gergelim ou orégano para finalizar (opcional)"
+    ],
+    "passos": [
+      "Misture a farinha, o fermento e o sal. Junte o iogurte e o azeite e mexa até formar uma massa.",
+      "Sove por 2 a 3 minutos, colocando farinha aos poucos só até parar de grudar. A massa deve ficar macia.",
+      "Divida em 6 partes, faça bolinhas, pincele com a gema ou o leite e salpique o gergelim ou o orégano.",
+      "Preaqueça a air fryer a 180 °C por 3 minutos. Arrume os pãezinhos sobre papel manteiga, com espaço entre eles (faça em duas levas se precisar).",
+      "Asse por 12 a 14 minutos, até dourar e o miolo não estar mais cru. Espere 5 minutos antes de abrir."
+    ],
+    "dica": "Se a casca dourar antes do miolo assar, baixe para 160 °C nos minutos finais.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Assa uma leva de pãezinhos sem ligar o forno",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Papel manteiga para air fryer",
+        "nota": "Os pães não grudam no cesto",
+        "busca": "papel manteiga para air fryer"
+      },
+      {
+        "nome": "Pincel culinário",
+        "nota": "Espalha a gema por igual para dourar",
+        "busca": "pincel culinario"
+      }
+    ]
   }
 ]
