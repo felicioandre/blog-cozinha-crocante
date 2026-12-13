@@ -3030,5 +3030,62 @@
         "busca": "termometro culinario"
       }
     ]
+  },
+  {
+    "slug": "curau-de-milho-frigideira",
+    "publicado": "2026-12-13",
+    "titulo": "Curau cremoso de milho-verde na frigideira",
+    "resumo": "Docinho de milho com canela, feito com poucos ingredientes e sem banho-maria.",
+    "emoji": "🌽",
+    "cor": "#fff1b8",
+    "chave": [
+      "milho verde",
+      "leite",
+      "açúcar"
+    ],
+    "opc": [
+      "manteiga",
+      "canela"
+    ],
+    "tags": [
+      "frigideira",
+      "doce"
+    ],
+    "tempo": "25 min",
+    "porcoes": "4 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "2 xícaras (cerca de 350 g) de grãos de milho-verde (3 espigas ou 2 latas escorridas)",
+      "2 xícaras (480 ml) de leite",
+      "4 colheres (sopa) de açúcar",
+      "1 colher (sopa) de manteiga",
+      "1 pitada de sal (dispense se usar milho em lata)",
+      "Canela em pó para polvilhar"
+    ],
+    "passos": [
+      "Bata o milho com o leite no liquidificador por 2 a 3 minutos, até ficar bem triturado.",
+      "Passe tudo por uma peneira, apertando o bagaço com uma colher para aproveitar o caldo.",
+      "Despeje o caldo na frigideira funda ainda fria e misture o açúcar, a manteiga e o sal.",
+      "Cozinhe em fogo médio-baixo por 12 a 15 minutos, mexendo sempre e raspando o fundo, até engrossar e aparecer o fundo da frigideira ao passar a espátula.",
+      "Distribua em potinhos, polvilhe canela e sirva morno ou gelado."
+    ],
+    "dica": "Ele firma mais ao esfriar: desligue o fogo quando estiver como um mingau grosso.",
+    "produtos": [
+      {
+        "nome": "Frigideira funda",
+        "nota": "Permite mexer o curau sem transbordar",
+        "busca": "frigideira funda"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Raspa o fundo e evita que grude",
+        "busca": "espatula de silicone"
+      },
+      {
+        "nome": "Batedor fouet",
+        "nota": "Ajuda a desfazer grumos enquanto engrossa",
+        "busca": "batedor fouet"
+      }
+    ]
   }
 ]
