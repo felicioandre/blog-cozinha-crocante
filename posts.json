@@ -3146,5 +3146,65 @@
         "busca": "pincel culinario"
       }
     ]
+  },
+  {
+    "slug": "bisteca-suina-com-alho-e-limao-air-fryer",
+    "publicado": "2026-12-14",
+    "titulo": "Bisteca suína com alho e limão na air fryer",
+    "resumo": "Bisteca de porco dourada por fora e suculenta por dentro, com tempero simples de alho e limão.",
+    "emoji": "🥩",
+    "cor": "#fbe0cf",
+    "chave": [
+      "bisteca suína|bisteca de porco",
+      "limão",
+      "alho"
+    ],
+    "opc": [
+      "páprica",
+      "alecrim",
+      "cheiro-verde"
+    ],
+    "tags": [
+      "airfryer",
+      "salgado"
+    ],
+    "tempo": "35 min",
+    "porcoes": "3 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "3 bistecas suínas de cerca de 2 cm de espessura (600 g no total)",
+      "2 dentes de alho amassados",
+      "Suco de 1/2 limão",
+      "1 colher (sopa) de azeite",
+      "1 colher (chá) de sal",
+      "1/2 colher (chá) de páprica",
+      "Pimenta-do-reino a gosto",
+      "Cheiro-verde e gomos de limão para servir (opcional)"
+    ],
+    "passos": [
+      "Seque as bistecas com papel toalha e faça 2 pequenos cortes na gordura da borda, para não enrolarem.",
+      "Misture o alho, o limão, o azeite, o sal, a páprica e a pimenta. Espalhe nas bistecas e deixe descansar por 15 minutos.",
+      "Preaqueça a air fryer a 200 °C por 3 minutos.",
+      "Arrume as bistecas no cesto em uma só camada (faça em duas levas se precisar) e asse por 7 minutos.",
+      "Vire e asse por mais 6 a 8 minutos, até dourar e o centro, perto do osso, chegar a pelo menos 71 °C. Deixe descansar 3 minutos antes de servir."
+    ],
+    "dica": "Bistecas finas secam rápido: se tiverem cerca de 1 cm, reduza o tempo para 5 minutos de cada lado e confira o ponto.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Doura a bisteca sem espirrar gordura no fogão",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Termômetro culinário",
+        "nota": "Mostra o ponto certo do porco sem ressecar",
+        "busca": "termometro culinario"
+      },
+      {
+        "nome": "Pegador de cozinha",
+        "nota": "Vira a carne sem furar e perder suco",
+        "busca": "pegador de cozinha"
+      }
+    ]
   }
 ]
