@@ -3206,5 +3206,63 @@
         "busca": "pegador de cozinha"
       }
     ]
+  },
+  {
+    "slug": "camarao-ao-alho-e-oleo-frigideira",
+    "publicado": "2026-12-15",
+    "titulo": "Camarão ao alho e óleo na frigideira",
+    "resumo": "Camarão suculento e aromático, pronto em poucos minutos, ótimo com arroz, macarrão ou pão.",
+    "emoji": "🍤",
+    "cor": "#ffe3d6",
+    "chave": [
+      "camarão limpo",
+      "alho"
+    ],
+    "opc": [
+      "pimenta calabresa",
+      "limão",
+      "salsinha"
+    ],
+    "tags": [
+      "frigideira",
+      "salgado"
+    ],
+    "tempo": "15 min",
+    "porcoes": "3 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "400 g de camarão médio limpo (sem casca e sem tripa)",
+      "5 dentes de alho fatiados finos",
+      "4 colheres (sopa) de azeite",
+      "1/2 colher (chá) de sal",
+      "1 pitada de pimenta calabresa (opcional)",
+      "Suco de 1/2 limão",
+      "Salsinha picada a gosto"
+    ],
+    "passos": [
+      "Seque bem os camarões com papel toalha e tempere com o sal.",
+      "Aqueça o azeite em fogo baixo na frigideira e junte o alho. Mexa por cerca de 1 minuto, só até perfumar, sem deixar escurecer.",
+      "Aumente para fogo médio, junte os camarões em uma só camada e a pimenta calabresa.",
+      "Cozinhe por 2 minutos de cada lado, até ficarem rosados e firmes. Não passe disso para não endurecerem.",
+      "Desligue o fogo, regue com o limão, misture a salsinha e sirva na hora."
+    ],
+    "dica": "Camarão úmido solta água e cozinha em vez de dourar: seque bem e não amontoe na frigideira. Se precisar, faça em duas levas.",
+    "produtos": [
+      {
+        "nome": "Frigideira antiaderente",
+        "nota": "Cozinha rápido e o alho não gruda nem queima",
+        "busca": "frigideira antiaderente"
+      },
+      {
+        "nome": "Espremedor de alho",
+        "nota": "Deixa o alho pronto em segundos",
+        "busca": "espremedor de alho"
+      },
+      {
+        "nome": "Pegador de cozinha",
+        "nota": "Vira os camarões sem espetar",
+        "busca": "pegador de cozinha"
+      }
+    ]
   }
 ]
