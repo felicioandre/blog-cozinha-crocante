@@ -664,6 +664,7 @@
     "resumo": "Doce por dentro, dourada por fora. Serve de acompanhamento ou lanche.",
     "emoji": "🍠",
     "palavra": "rodelas",
+    "imagem": "20-batata-doce.jpg",
     "cor": "#f1d0b8",
     "chave": [
       "batata-doce",
@@ -714,6 +715,7 @@
     "resumo": "Petisco dourado e quentinho em menos de 10 minutos, com orégano e um fio de mel.",
     "emoji": "🧀",
     "palavra": "queijo",
+    "imagem": "19-queijo-coalho.jpg",
     "cor": "#fdeab8",
     "chave": [
       "queijo coalho"
@@ -761,6 +763,7 @@
     "resumo": "Clássico de almoço: bife selado e cebola macia, pronto em 15 minutos.",
     "emoji": "🥩",
     "palavra": "bife",
+    "imagem": "18-bife-acebolado.jpg",
     "cor": "#f2cdc4",
     "chave": [
       "bife",
@@ -812,6 +815,7 @@
     "resumo": "Jantar de 15 minutos com poucos ingredientes e muito sabor.",
     "emoji": "🍝",
     "palavra": "macarrao",
+    "imagem": "17-macarrao-alho-oleo.jpg",
     "cor": "#f8e5b5",
     "chave": [
       "espaguete|macarrão",
@@ -866,6 +870,7 @@
     "resumo": "Mistura de crepe e tapioca com 3 ingredientes. Pronta em 5 minutos.",
     "emoji": "🫓",
     "palavra": "crepioca",
+    "imagem": "16-crepioca-queijo.jpg",
     "cor": "#fbeccc",
     "chave": [
       "ovo",
@@ -919,6 +924,7 @@
     "resumo": "O segredo é o fogo baixo e tirar do fogo ainda úmido.",
     "emoji": "🥚",
     "palavra": "ovos",
+    "imagem": "15-ovos-mexidos.jpg",
     "cor": "#fff0b8",
     "chave": [
       "ovo",
@@ -970,6 +976,7 @@
     "resumo": "Massa de liquidificador, recheio simples e pronta em 25 minutos.",
     "emoji": "🥞",
     "palavra": "panqueca",
+    "imagem": "14-panqueca-presunto-queijo.jpg",
     "cor": "#f9e1bf",
     "chave": [
       "ovo",
@@ -1028,6 +1035,7 @@
     "resumo": "Um clássico de família feito em uma frigideira funda, em 25 minutos.",
     "emoji": "🍲",
     "palavra": "strogonoff",
+    "imagem": "13-strogonoff-frango.jpg",
     "cor": "#f6d4c6",
     "chave": [
       "frango",
@@ -1086,6 +1094,7 @@
     "resumo": "Refogado simples e saudável, ótimo para o almoço e para marmitas.",
     "emoji": "🥘",
     "palavra": "carne",
+    "imagem": "12-carne-moida-legumes.jpg",
     "cor": "#f1d4bd",
     "chave": [
       "carne moída",
