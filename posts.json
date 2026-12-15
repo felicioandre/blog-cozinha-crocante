@@ -1145,6 +1145,7 @@
     "resumo": "Pão crocante por fora, queijo derretido por dentro, em menos de 10 minutos.",
     "emoji": "🥪",
     "palavra": "misto",
+    "imagem": "11-misto-quente.jpg",
     "cor": "#f8e6bd",
     "chave": [
       "pão de forma",
@@ -1193,6 +1194,7 @@
     "resumo": "Café da manhã de fim de semana, com mel, frutas ou o que você tiver.",
     "emoji": "🥞",
     "palavra": "americana",
+    "imagem": "05-panqueca-americana.jpg",
     "cor": "#fbe3b8",
     "chave": [
       "farinha de trigo",
@@ -1307,6 +1309,7 @@
     "resumo": "Casquinha crocante e centro macio, em uma forma pequena.",
     "emoji": "🍫",
     "palavra": "brownie",
+    "imagem": "10-brownie.jpg",
     "cor": "#e3cdbd",
     "chave": [
       "chocolate meio amargo",
@@ -1361,6 +1364,7 @@
     "resumo": "Dois ingredientes na base, sem farinha de trigo e sem açúcar adicionado.",
     "emoji": "🍪",
     "palavra": "cookie",
+    "imagem": "09-cookie-banana-aveia.jpg",
     "cor": "#f2dfb7",
     "chave": [
       "banana",
@@ -1411,6 +1415,7 @@
     "resumo": "Sobremesa leve que fica ótima com sorvete, iogurte ou sozinha.",
     "emoji": "🍍",
     "palavra": "abacaxi",
+    "imagem": "08-abacaxi-grelhado.jpg",
     "cor": "#fff0a8",
     "chave": [
       "abacaxi",
@@ -1462,6 +1467,7 @@
     "resumo": "Lanche doce, sem glúten e pronto em 5 minutos.",
     "emoji": "🌯",
     "palavra": "tapioca",
+    "imagem": "07-tapioca-banana-canela.jpg",
     "cor": "#fbeac2",
     "chave": [
       "goma de tapioca",
@@ -1512,6 +1518,7 @@
     "resumo": "Massa fina e crocante, pronta em 10 minutos. Ótima para a criançada.",
     "emoji": "🍕",
     "palavra": "pizza",
+    "imagem": "06-mini-pizza-pao-sirio.jpg",
     "cor": "#f8d9c0",
     "chave": [
       "pão sírio",
