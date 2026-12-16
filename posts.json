@@ -3280,5 +3280,62 @@
         "busca": "pegador de cozinha"
       }
     ]
+  },
+  {
+    "slug": "pe-de-moleque-frigideira",
+    "publicado": "2026-12-16",
+    "titulo": "Pé de moleque de frigideira",
+    "resumo": "Doce de amendoim macio com leite condensado, feito em uma panela só e ótimo para as festas.",
+    "emoji": "🥜",
+    "cor": "#f8e4c4",
+    "chave": [
+      "amendoim",
+      "leite condensado",
+      "açúcar"
+    ],
+    "opc": [
+      "sal"
+    ],
+    "tags": [
+      "frigideira",
+      "doce"
+    ],
+    "tempo": "20 min",
+    "porcoes": "20 pedaços",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "2 xícaras (chá) de amendoim torrado e sem pele",
+      "1 xícara (chá) de açúcar",
+      "1 colher (sopa) de manteiga",
+      "1 lata (395 g) de leite condensado",
+      "1 pitada de sal (opcional)",
+      "Manteiga para untar"
+    ],
+    "passos": [
+      "Unte com manteiga uma forma ou assadeira pequena e deixe à mão.",
+      "Na frigideira funda, derreta o açúcar em fogo baixo, mexendo de vez em quando, até virar um caramelo dourado claro (5 a 6 minutos). Não deixe escurecer, para não amargar.",
+      "Desligue o fogo, junte a manteiga e despeje o leite condensado aos poucos, com cuidado, porque o caramelo borbulha e espirra.",
+      "Volte ao fogo baixo e mexa sem parar até o caramelo dissolver e a massa desgrudar do fundo (6 a 8 minutos).",
+      "Misture o amendoim e o sal, mexa por mais 1 minuto e espalhe na forma untada.",
+      "Espere cerca de 40 minutos, até esfriar e firmar, e corte em quadrados."
+    ],
+    "dica": "Caramelo queima muito a pele: use espátula de cabo longo e mantenha as crianças longe do fogão. Se sobrarem pedrinhas de açúcar, continue mexendo em fogo baixo que elas derretem.",
+    "produtos": [
+      {
+        "nome": "Frigideira funda",
+        "nota": "Tem espaço para o caramelo borbulhar sem transbordar",
+        "busca": "frigideira funda"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Raspa o fundo e não deixa o doce grudar",
+        "busca": "espatula de silicone"
+      },
+      {
+        "nome": "Forma de silicone",
+        "nota": "Desenforma o doce sem quebrar",
+        "busca": "forma de silicone"
+      }
+    ]
   }
 ]
