@@ -3337,5 +3337,63 @@
         "busca": "forma de silicone"
       }
     ]
+  },
+  {
+    "slug": "broinha-de-fuba-air-fryer",
+    "publicado": "2026-12-17",
+    "titulo": "Broinha de fubá na air fryer",
+    "resumo": "Broinhas douradas por fora e macias por dentro, com cheirinho de erva-doce para acompanhar o café.",
+    "emoji": "🌽",
+    "cor": "#fcefb4",
+    "chave": [
+      "fubá",
+      "farinha de trigo",
+      "ovo",
+      "açúcar",
+      "manteiga|margarina"
+    ],
+    "opc": [
+      "erva-doce",
+      "leite"
+    ],
+    "tags": [
+      "airfryer",
+      "doce"
+    ],
+    "tempo": "30 min",
+    "porcoes": "14 broinhas",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "1 xícara (chá) de fubá",
+      "1 xícara (chá) de farinha de trigo",
+      "1/2 xícara (chá) de açúcar",
+      "1 ovo",
+      "3 colheres (sopa) de manteiga ou margarina em temperatura ambiente",
+      "1 colher (chá) de fermento em pó",
+      "1 pitada de sal",
+      "1 colher (chá) de erva-doce (opcional)",
+      "1 a 3 colheres (sopa) de leite, se a massa precisar"
+    ],
+    "passos": [
+      "Em uma tigela, misture o fubá, a farinha, o açúcar, o fermento, o sal e a erva-doce.",
+      "Junte o ovo e a manteiga e amasse com as mãos até a massa unir. Se ficar esfarelando, acrescente o leite, uma colher por vez.",
+      "Faça 14 bolinhas do tamanho de uma noz e achate de leve. Se quiser, passe cada uma no fubá.",
+      "Preaqueça a air fryer a 160 °C por 3 minutos e forre o cesto com papel manteiga próprio, sem cobrir todos os furos.",
+      "Coloque as broinhas com espaço entre elas, pois crescem, e asse por 10 a 12 minutos, até dourar e rachar de leve. Faça em levas.",
+      "Deixe esfriar por 5 minutos antes de tirar do cesto, para firmarem."
+    ],
+    "dica": "Elas saem macias e terminam de firmar ao esfriar. Asse uma broinha de teste: cada air fryer esquenta de um jeito.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Assa as broinhas sem ligar o forno",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Papel manteiga para air fryer",
+        "nota": "A massa não gruda no cesto",
+        "busca": "papel manteiga para air fryer"
+      }
+    ]
   }
 ]
