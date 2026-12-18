@@ -3395,5 +3395,65 @@
         "busca": "papel manteiga para air fryer"
       }
     ]
+  },
+  {
+    "slug": "abobrinha-crocante-air-fryer",
+    "publicado": "2026-12-18",
+    "titulo": "Abobrinha crocante na air fryer",
+    "resumo": "Rodelas de abobrinha empanadas com parmesão, sequinhas por fora e macias por dentro, ótimas de petisco ou acompanhamento.",
+    "emoji": "🥒",
+    "cor": "#e3f2d3",
+    "chave": [
+      "abobrinha",
+      "farinha de rosca|panko",
+      "ovo",
+      "queijo parmesão"
+    ],
+    "opc": [
+      "páprica",
+      "azeite"
+    ],
+    "tags": [
+      "airfryer",
+      "salgado"
+    ],
+    "tempo": "25 min",
+    "porcoes": "3 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "2 abobrinhas médias",
+      "2 ovos",
+      "1 xícara (chá) de farinha de rosca ou panko",
+      "1/2 xícara (chá) de parmesão ralado",
+      "1 colher (chá) de páprica (opcional)",
+      "Sal e pimenta-do-reino a gosto",
+      "Azeite em spray ou um fio de azeite"
+    ],
+    "passos": [
+      "Lave a abobrinha e corte em rodelas de 1 cm. Seque bem com papel toalha e tempere com sal.",
+      "Bata os ovos em um prato fundo. Em outro, misture a farinha de rosca, o parmesão, a páprica e a pimenta.",
+      "Passe cada rodela no ovo e depois na mistura de farinha, apertando de leve para grudar.",
+      "Preaqueça a air fryer a 200 °C por 3 minutos. Disponha as rodelas em uma camada só e borrife um pouco de azeite.",
+      "Asse por 8 a 10 minutos, vire, borrife de novo e asse mais 4 a 5 minutos, até dourar. Faça em levas se precisar.",
+      "Sirva logo, enquanto está crocante, com limão ou molho de iogurte."
+    ],
+    "dica": "Secar bem as rodelas antes de empanar é o segredo: abobrinha solta água e, molhada, deixa a casquinha mole.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Deixa a casquinha crocante com pouquíssimo óleo",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Pegador de cozinha",
+        "nota": "Para virar as rodelas sem quebrar a casquinha",
+        "busca": "pegador de cozinha"
+      },
+      {
+        "nome": "Pincel culinário",
+        "nota": "Espalha o azeite de forma uniforme",
+        "busca": "pincel culinario"
+      }
+    ]
   }
 ]
