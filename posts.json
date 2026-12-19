@@ -3455,5 +3455,62 @@
         "busca": "pincel culinario"
       }
     ]
+  },
+  {
+    "slug": "banana-da-terra-com-canela-air-fryer",
+    "publicado": "2026-12-19",
+    "titulo": "Banana-da-terra com canela na air fryer",
+    "resumo": "Rodelas de banana-da-terra bem maduras, caramelizadas por fora e macias por dentro, com canela e um fio de mel. Sobremesa simples e sem fritura.",
+    "emoji": "🍌",
+    "cor": "#fff1c1",
+    "chave": [
+      "banana-da-terra",
+      "canela"
+    ],
+    "opc": [
+      "mel",
+      "manteiga",
+      "açúcar mascavo"
+    ],
+    "tags": [
+      "airfryer",
+      "doce"
+    ],
+    "tempo": "20 min",
+    "porcoes": "2 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "2 bananas-da-terra bem maduras (casca bem escura)",
+      "1 colher (sopa) de manteiga derretida",
+      "1 colher (sopa) de açúcar mascavo ou açúcar comum",
+      "1 colher (chá) de canela em pó",
+      "1 pitada de sal",
+      "Mel para finalizar (opcional)"
+    ],
+    "passos": [
+      "Descasque as bananas e corte em rodelas grossas, de 1,5 cm, ou em tiras no comprimento.",
+      "Em uma tigela, misture a manteiga, o açúcar, a canela e o sal. Junte a banana e mexa com cuidado para envolver tudo.",
+      "Preaqueça a air fryer a 180 °C por 3 minutos. Forre o cesto com papel manteiga próprio para air fryer, se quiser.",
+      "Disponha a banana em uma camada só, sem sobrepor. Asse por 8 minutos, vire com cuidado e asse mais 5 a 7 minutos, até dourar nas pontas.",
+      "Deixe amornar por 2 minutos, pois o açúcar fica muito quente, e sirva com um fio de mel."
+    ],
+    "dica": "Quanto mais escura a casca, mais doce e macia fica a banana-da-terra. Se ainda estiver amarela, espere amadurecer ou ela fica seca e sem sabor.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Carameliza a banana com pouquíssima gordura",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Papel manteiga para air fryer",
+        "nota": "O açúcar não gruda no cesto",
+        "busca": "papel manteiga para air fryer"
+      },
+      {
+        "nome": "Pegador de cozinha",
+        "nota": "Para virar as rodelas sem desmanchar",
+        "busca": "pegador de cozinha"
+      }
+    ]
   }
 ]
