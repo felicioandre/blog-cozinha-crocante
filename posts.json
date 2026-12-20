@@ -3512,5 +3512,61 @@
         "busca": "pegador de cozinha"
       }
     ]
+  },
+  {
+    "slug": "cuscuz-doce-de-coco-frigideira",
+    "publicado": "2026-12-20",
+    "titulo": "Cuscuz doce de coco na frigideira",
+    "resumo": "Flocão hidratado no leite com coco, adoçado e finalizado com canela. Sobremesa cremosa e quentinha, pronta em minutos.",
+    "emoji": "🥥",
+    "cor": "#f6efe2",
+    "chave": [
+      "flocão de milho",
+      "leite",
+      "coco ralado",
+      "açúcar"
+    ],
+    "opc": [
+      "leite de coco",
+      "canela",
+      "leite condensado"
+    ],
+    "tags": [
+      "frigideira",
+      "doce"
+    ],
+    "tempo": "15 min",
+    "porcoes": "4 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "1 xícara (chá) de flocão de milho",
+      "1 xícara (chá) de leite",
+      "1/2 xícara (chá) de leite de coco",
+      "3 colheres (sopa) de açúcar",
+      "3 colheres (sopa) de coco ralado",
+      "1 colher (sopa) de manteiga",
+      "1 pitada de sal",
+      "Canela em pó para finalizar"
+    ],
+    "passos": [
+      "Em uma frigideira funda, leve ao fogo médio o leite, o leite de coco, o açúcar, a manteiga e o sal. Mexa até o açúcar dissolver e começar a ferver.",
+      "Abaixe o fogo, junte o flocão e o coco ralado e misture bem por 1 minuto.",
+      "Tampe, desligue o fogo e deixe descansar por 5 minutos para o flocão hidratar.",
+      "Solte os grãos com um garfo ou espátula. Se ficar seco, regue com mais 2 colheres (sopa) de leite quente.",
+      "Sirva morno, polvilhado com canela."
+    ],
+    "dica": "Para uma versão mais cremosa, finalize com 2 colheres (sopa) de leite condensado misturadas ao cuscuz ainda quente.",
+    "produtos": [
+      {
+        "nome": "Frigideira funda",
+        "nota": "Comporta o leite fervendo sem derramar",
+        "busca": "frigideira funda"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Mexe sem riscar o fundo antiaderente",
+        "busca": "espatula de silicone"
+      }
+    ]
   }
 ]
