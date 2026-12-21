@@ -3568,5 +3568,68 @@
         "busca": "espatula de silicone"
       }
     ]
+  },
+  {
+    "slug": "arroz-frito-com-legumes-e-ovo-frigideira",
+    "publicado": "2026-12-21",
+    "titulo": "Arroz frito com legumes e ovo na frigideira",
+    "resumo": "O arroz de ontem vira um prato completo: douradinho, com cenoura, ervilha, ovo mexido e um toque de shoyu.",
+    "emoji": "🍛",
+    "cor": "#fdf0d5",
+    "chave": [
+      "arroz cozido",
+      "ovo",
+      "cenoura",
+      "ervilha|milho"
+    ],
+    "opc": [
+      "cebola",
+      "alho",
+      "shoyu",
+      "cebolinha"
+    ],
+    "tags": [
+      "frigideira",
+      "salgado"
+    ],
+    "tempo": "20 min",
+    "porcoes": "3 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "3 xícaras (chá) de arroz cozido e gelado",
+      "2 ovos",
+      "1 cenoura pequena em cubinhos",
+      "1/2 xícara (chá) de ervilha ou milho escorrido",
+      "1/2 cebola picada",
+      "1 dente de alho picado",
+      "2 colheres (sopa) de óleo",
+      "2 colheres (sopa) de shoyu",
+      "Cebolinha picada e sal a gosto"
+    ],
+    "passos": [
+      "Aqueça 1 colher (sopa) de óleo em uma frigideira grande, em fogo médio. Junte os ovos, mexa até ficarem totalmente firmes e reserve.",
+      "Coloque o restante do óleo e refogue a cebola e a cenoura por 4 minutos, até a cenoura começar a amaciar. Acrescente o alho e refogue por 30 segundos.",
+      "Aumente o fogo, junte o arroz e desfaça os grumos. Deixe aquecer e dourar por 5 minutos, mexendo de vez em quando, até ficar bem quente por inteiro.",
+      "Acrescente a ervilha, o ovo reservado e o shoyu e misture por 2 minutos.",
+      "Acerte o sal, finalize com cebolinha e sirva na hora."
+    ],
+    "dica": "Use arroz guardado na geladeira logo após o preparo, por no máximo 1 dia: gelado, ele fica soltinho e não empapa.",
+    "produtos": [
+      {
+        "nome": "Frigideira antiaderente",
+        "nota": "Doura o arroz sem grudar",
+        "busca": "frigideira antiaderente"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Desfaz os grumos sem riscar o fundo",
+        "busca": "espatula de silicone"
+      },
+      {
+        "nome": "Tábua de corte",
+        "nota": "Para picar os legumes em cubinhos iguais",
+        "busca": "tabua de corte"
+      }
+    ]
   }
 ]
