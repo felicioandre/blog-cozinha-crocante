@@ -3631,5 +3631,62 @@
         "busca": "tabua de corte"
       }
     ]
+  },
+  {
+    "slug": "polenta-palito-air-fryer",
+    "publicado": "2026-12-21",
+    "titulo": "Polenta palito crocante na air fryer",
+    "resumo": "Palitos de polenta sequinhos por fora e cremosos por dentro, com parmesão e páprica, sem fritura em óleo.",
+    "emoji": "🍟",
+    "cor": "#fff1b8",
+    "chave": [
+      "polenta"
+    ],
+    "opc": [
+      "queijo parmesão",
+      "páprica",
+      "orégano",
+      "azeite|óleo"
+    ],
+    "tags": [
+      "airfryer",
+      "salgado"
+    ],
+    "tempo": "25 min",
+    "porcoes": "3 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "500 g de polenta pronta firme (em bloco)",
+      "1 colher (sopa) de azeite ou óleo",
+      "3 colheres (sopa) de queijo parmesão ralado",
+      "1/2 colher (chá) de páprica",
+      "Orégano e sal a gosto"
+    ],
+    "passos": [
+      "Preaqueça a air fryer a 200 °C por 3 minutos.",
+      "Corte a polenta em palitos de cerca de 1,5 cm de espessura e seque bem com papel-toalha.",
+      "Pincele os palitos com o azeite, com cuidado para não quebrar, e polvilhe a páprica.",
+      "Arrume no cesto em uma só camada, com espaço entre eles (faça em levas, se precisar), e asse a 200 °C por 10 minutos.",
+      "Vire os palitos com o pegador e asse por mais 6 a 8 minutos, até dourarem e ficarem com casquinha.",
+      "Polvilhe o parmesão, o orégano e o sal (se precisar) e asse por mais 2 minutos. Sirva na hora."
+    ],
+    "dica": "Secar bem a polenta e deixar espaço entre os palitos é o que garante a casquinha.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Deixa a polenta crocante com pouco óleo",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Pincel culinário",
+        "nota": "Espalha o azeite sem quebrar os palitos",
+        "busca": "pincel culinario"
+      },
+      {
+        "nome": "Pegador de cozinha",
+        "nota": "Vira os palitos com delicadeza",
+        "busca": "pegador de cozinha"
+      }
+    ]
   }
 ]
