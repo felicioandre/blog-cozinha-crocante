@@ -3688,5 +3688,58 @@
         "busca": "pegador de cozinha"
       }
     ]
+  },
+  {
+    "slug": "mingau-de-aveia-com-banana-frigideira",
+    "publicado": "2026-12-22",
+    "titulo": "Mingau de aveia com banana na frigideira",
+    "resumo": "Mingau cremoso e quentinho, pronto em 10 minutos, com banana e canela.",
+    "emoji": "🥣",
+    "cor": "#fdeccf",
+    "chave": [
+      "aveia",
+      "leite",
+      "banana"
+    ],
+    "opc": [
+      "canela",
+      "mel|açúcar",
+      "leite em pó"
+    ],
+    "tags": [
+      "frigideira",
+      "doce"
+    ],
+    "tempo": "10 min",
+    "porcoes": "2 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "2 xícaras (chá) de leite",
+      "4 colheres (sopa) de aveia em flocos",
+      "1 banana madura em rodelas",
+      "1 colher (chá) de canela em pó",
+      "1 a 2 colheres (sopa) de mel ou açúcar, a gosto",
+      "1 pitada de sal"
+    ],
+    "passos": [
+      "Coloque o leite, a aveia e a pitada de sal em uma frigideira funda e leve ao fogo médio.",
+      "Mexa com a espátula de silicone por 5 a 6 minutos, até o mingau engrossar e começar a levantar fervura leve.",
+      "Junte metade da banana e a canela e mexa por mais 2 minutos, amassando um pouco a fruta.",
+      "Desligue o fogo, adoce com o mel ou o açúcar e misture bem.",
+      "Sirva em tigelas, com o restante da banana por cima e mais um pouco de canela."
+    ],
+    "dica": "Mexa sempre, principalmente nos primeiros minutos, para a aveia não grudar no fundo da frigideira.",
+    "produtos": [
+      {
+        "nome": "Frigideira funda",
+        "nota": "Cabe o leite sem derramar ao ferver",
+        "busca": "frigideira funda"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Mexe o mingau sem riscar o fundo",
+        "busca": "espatula de silicone"
+      }
+    ]
   }
 ]
