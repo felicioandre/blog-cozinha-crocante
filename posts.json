@@ -3741,5 +3741,66 @@
         "busca": "espatula de silicone"
       }
     ]
+  },
+  {
+    "slug": "frango-grelhado-ao-limao-frigideira",
+    "publicado": "2026-12-23",
+    "titulo": "Frango grelhado ao limão na frigideira",
+    "resumo": "Filé de frango macio e douradinho, temperado com limão e alho, pronto em 20 minutos.",
+    "emoji": "🍋",
+    "cor": "#fff6c9",
+    "chave": [
+      "peito de frango",
+      "limão",
+      "alho",
+      "sal"
+    ],
+    "opc": [
+      "pimenta-do-reino",
+      "azeite",
+      "salsinha"
+    ],
+    "tags": [
+      "frigideira",
+      "salgado"
+    ],
+    "tempo": "20 min",
+    "porcoes": "2 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "2 filés de peito de frango (cerca de 300 g)",
+      "Suco de 1 limão",
+      "2 dentes de alho amassados",
+      "1 colher (chá) de sal",
+      "Pimenta-do-reino a gosto",
+      "1 colher (sopa) de azeite",
+      "Salsinha picada a gosto, para servir"
+    ],
+    "passos": [
+      "Abra os filés ao meio na horizontal, para ficarem com cerca de 1 cm de espessura e cozinharem por igual.",
+      "Tempere com o suco de limão, o alho, o sal e a pimenta e deixe descansar por 10 minutos.",
+      "Aqueça uma frigideira antiaderente em fogo médio-alto com o azeite.",
+      "Grelhe os filés por 4 a 5 minutos de cada lado, virando com o pegador, até dourarem.",
+      "Confira se o centro chegou a 74 °C ou se não há mais partes rosadas e o suco sai claro.",
+      "Deixe descansar por 2 minutos, polvilhe a salsinha e sirva com arroz e salada."
+    ],
+    "dica": "Não mexa nos filés logo no começo: deixe dourar até soltarem sozinhos da frigideira antes de virar.",
+    "produtos": [
+      {
+        "nome": "Frigideira antiaderente",
+        "nota": "Doura sem grudar e usa pouco óleo",
+        "busca": "frigideira antiaderente"
+      },
+      {
+        "nome": "Termômetro culinário",
+        "nota": "Garante o frango no ponto certo, a 74 °C",
+        "busca": "termometro culinario"
+      },
+      {
+        "nome": "Pegador de cozinha",
+        "nota": "Vira os filés sem furar",
+        "busca": "pegador de cozinha"
+      }
+    ]
   }
 ]
