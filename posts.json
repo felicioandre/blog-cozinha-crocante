@@ -3802,5 +3802,67 @@
         "busca": "pegador de cozinha"
       }
     ]
+  },
+  {
+    "slug": "bolinho-de-cenoura-air-fryer",
+    "publicado": "2026-12-24",
+    "titulo": "Bolinho de cenoura na air fryer",
+    "resumo": "Bolinhos fofinhos de cenoura, assados na air fryer em 15 minutos, ótimos para o café da tarde.",
+    "emoji": "🥕",
+    "cor": "#ffe6cc",
+    "chave": [
+      "cenoura",
+      "ovo",
+      "açúcar",
+      "farinha de trigo"
+    ],
+    "opc": [
+      "óleo",
+      "fermento",
+      "chocolate em pó"
+    ],
+    "tags": [
+      "airfryer",
+      "doce"
+    ],
+    "tempo": "30 min",
+    "porcoes": "8 bolinhos",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "1 cenoura média ralada fino (cerca de 100 g)",
+      "2 ovos",
+      "1/3 de xícara de óleo",
+      "3/4 de xícara de açúcar",
+      "1 xícara de farinha de trigo",
+      "1 colher (sopa) de fermento em pó",
+      "8 forminhas de silicone"
+    ],
+    "passos": [
+      "Pré-aqueça a air fryer a 170 °C por 3 minutos.",
+      "Em uma tigela, misture com o fouet os ovos, o óleo e o açúcar até ficar homogêneo.",
+      "Junte a cenoura ralada e misture.",
+      "Acrescente a farinha e, por último, o fermento, mexendo só até incorporar.",
+      "Distribua a massa nas forminhas, até 2/3 da altura.",
+      "Asse por 15 a 18 minutos, até dourar e um palito sair limpo do centro.",
+      "Espere amornar por 5 minutos antes de desenformar."
+    ],
+    "dica": "Rale a cenoura bem fina para os bolinhos ficarem macios e crescerem por igual; se dourar rápido demais, baixe para 160 °C.",
+    "produtos": [
+      {
+        "nome": "Forma de silicone",
+        "nota": "Forminhas que desenformam fácil e vão direto à air fryer",
+        "busca": "forma de silicone"
+      },
+      {
+        "nome": "Ralador",
+        "nota": "Rala a cenoura fina para uma massa macia",
+        "busca": "ralador"
+      },
+      {
+        "nome": "Batedor fouet",
+        "nota": "Mistura a massa sem empelotar",
+        "busca": "batedor fouet"
+      }
+    ]
   }
 ]
