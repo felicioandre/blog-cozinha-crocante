@@ -3864,5 +3864,60 @@
         "busca": "batedor fouet"
       }
     ]
+  },
+  {
+    "slug": "queijo-grelhado-com-goiabada-frigideira",
+    "publicado": "2026-12-25",
+    "titulo": "Queijo grelhado com goiabada na frigideira",
+    "resumo": "Fatias de queijo douradas por fora e derretidas por dentro, com goiabada quentinha: o romeu e julieta de frigideira.",
+    "emoji": "🧀",
+    "cor": "#ffeccf",
+    "chave": [
+      "queijo minas|queijo coalho",
+      "goiabada"
+    ],
+    "opc": [
+      "canela",
+      "manteiga"
+    ],
+    "tags": [
+      "frigideira",
+      "doce"
+    ],
+    "tempo": "15 min",
+    "porcoes": "2 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "200 g de queijo minas frescal firme ou queijo coalho em fatias de 1 cm",
+      "4 fatias finas de goiabada (cerca de 80 g)",
+      "1 colher (chá) de manteiga",
+      "1 pitada de canela em pó (opcional)"
+    ],
+    "passos": [
+      "Seque bem as fatias de queijo com papel toalha para dourarem sem soltar água.",
+      "Aqueça a frigideira antiaderente em fogo médio e derreta a manteiga.",
+      "Coloque o queijo e deixe dourar por 2 a 3 minutos de cada lado, sem mexer, até formar uma crosta.",
+      "Retire o queijo e, na mesma frigideira, em fogo baixo, aqueça a goiabada por 1 a 2 minutos, virando com a espátula, até amolecer.",
+      "Monte os pratos com o queijo e a goiabada por cima e polvilhe canela.",
+      "Sirva ainda quente."
+    ],
+    "dica": "Use o queijo bem seco e não mexa nas fatias antes de dourarem; assim elas desgrudam sozinhas da frigideira. Se a goiabada estiver dura, adicione 1 colher (sopa) de água.",
+    "produtos": [
+      {
+        "nome": "Frigideira antiaderente",
+        "nota": "Doura o queijo sem grudar e usa pouca gordura",
+        "busca": "frigideira antiaderente"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Vira o queijo e amolece a goiabada sem riscar o fundo",
+        "busca": "espatula de silicone"
+      },
+      {
+        "nome": "Tábua de corte",
+        "nota": "Para fatiar o queijo e a goiabada com segurança",
+        "busca": "tabua de corte"
+      }
+    ]
   }
 ]
