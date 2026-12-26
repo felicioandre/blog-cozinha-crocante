@@ -3919,5 +3919,65 @@
         "busca": "tabua de corte"
       }
     ]
+  },
+  {
+    "slug": "tomate-gratinado-air-fryer",
+    "publicado": "2026-12-26",
+    "titulo": "Tomate gratinado com queijo na air fryer",
+    "resumo": "Metades de tomate com queijo derretido e orégano, douradas na air fryer: acompanhamento prático que fica pronto em 15 minutos.",
+    "emoji": "🍅",
+    "cor": "#ffe3dc",
+    "chave": [
+      "tomate",
+      "queijo muçarela|queijo parmesão"
+    ],
+    "opc": [
+      "orégano",
+      "azeite",
+      "alho"
+    ],
+    "tags": [
+      "airfryer",
+      "salgado"
+    ],
+    "tempo": "15 min",
+    "porcoes": "2 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "2 tomates grandes firmes (maduros, mas não moles)",
+      "100 g de muçarela ralada ou em fatias",
+      "2 colheres (sopa) de parmesão ralado",
+      "1 colher (sopa) de azeite",
+      "1 dente de alho picado (opcional)",
+      "1 colher (chá) de orégano",
+      "Sal e pimenta-do-reino a gosto"
+    ],
+    "passos": [
+      "Corte os tomates ao meio, no sentido da largura, e retire um pouco das sementes com uma colher.",
+      "Tempere as metades com sal, pimenta, alho e um fio de azeite.",
+      "Cubra cada metade com a muçarela e polvilhe o parmesão e o orégano.",
+      "Pré-aqueça a air fryer a 180 °C por 3 minutos.",
+      "Coloque os tomates na cesta, com o lado do queijo para cima, sem encostar uns nos outros.",
+      "Asse por 7 a 9 minutos, até o queijo derreter e dourar levemente.",
+      "Espere 2 minutos antes de servir, pois o recheio sai muito quente."
+    ],
+    "dica": "Escolha tomates firmes e retire parte das sementes: assim eles não soltam água demais e mantêm a forma. Se o queijo dourar rápido, cubra com um pedaço de papel manteiga furado por cima.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Gratina o queijo em poucos minutos sem esquentar o forno",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Papel manteiga para air fryer",
+        "nota": "Protege a cesta contra o queijo derretido e facilita a limpeza",
+        "busca": "papel manteiga para air fryer"
+      },
+      {
+        "nome": "Pegador de cozinha",
+        "nota": "Tira os tomates quentes da cesta sem desmontar",
+        "busca": "pegador de cozinha"
+      }
+    ]
   }
 ]
