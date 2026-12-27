@@ -3979,5 +3979,68 @@
         "busca": "pegador de cozinha"
       }
     ]
+  },
+  {
+    "slug": "bolo-de-caneca-de-chocolate-air-fryer",
+    "publicado": "2026-12-27",
+    "titulo": "Bolo de caneca de chocolate na air fryer",
+    "resumo": "Bolinho macio de chocolate assado direto na caneca: mistura em 5 minutos e fica pronto em cerca de 15.",
+    "emoji": "🍫",
+    "cor": "#f1ddd0",
+    "chave": [
+      "ovo",
+      "chocolate em pó|cacau em pó",
+      "farinha de trigo"
+    ],
+    "opc": [
+      "leite condensado",
+      "granulado",
+      "sorvete"
+    ],
+    "tags": [
+      "airfryer",
+      "doce"
+    ],
+    "tempo": "20 min",
+    "porcoes": "2 canecas",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "2 ovos",
+      "6 colheres (sopa) de leite",
+      "4 colheres (sopa) de óleo",
+      "8 colheres (sopa) de farinha de trigo",
+      "6 colheres (sopa) de açúcar",
+      "4 colheres (sopa) de chocolate em pó ou cacau em pó",
+      "1 colher (chá) de fermento em pó",
+      "2 colheres (sopa) de granulado ou chocolate picado (opcional)"
+    ],
+    "passos": [
+      "Unte duas canecas de cerâmica ou vidro resistentes ao calor (sem detalhes metálicos), com capacidade de uns 300 ml.",
+      "Em uma tigela, bata os ovos com o leite e o óleo com o fouet até misturar bem.",
+      "Junte a farinha, o açúcar e o chocolate em pó e mexa até a massa ficar lisa, sem grumes.",
+      "Acrescente o fermento, misture delicadamente e divida a massa entre as canecas, enchendo até no máximo dois terços.",
+      "Pré-aqueça a air fryer a 160 °C por 3 minutos.",
+      "Coloque as canecas na cesta, com espaço entre elas, e asse por 13 a 15 minutos.",
+      "Teste com um palito: se sair limpo, está pronto. Se ainda sair massa, asse mais 2 minutos.",
+      "Espere 3 minutos antes de comer; a caneca fica muito quente."
+    ],
+    "dica": "Não encha a caneca além de dois terços, porque a massa cresce bastante. Se o topo escurecer rápido, cubra com um pedaço de papel alumínio e termine o tempo.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Assa o bolinho por igual sem precisar ligar o forno",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Batedor fouet",
+        "nota": "Mistura a massa sem grumes em poucos segundos",
+        "busca": "batedor fouet"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Raspa a tigela e aproveita toda a massa",
+        "busca": "espatula de silicone"
+      }
+    ]
   }
 ]
