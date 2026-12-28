@@ -4042,5 +4042,67 @@
         "busca": "espatula de silicone"
       }
     ]
+  },
+  {
+    "slug": "tortilha-de-batata-frigideira",
+    "publicado": "2026-12-28",
+    "titulo": "Tortilha de batata na frigideira",
+    "resumo": "Omelete espanhola com batata macia e cebola dourada: usa só ingredientes de geladeira e rende um almoço completo.",
+    "emoji": "🥔",
+    "cor": "#f6e7c1",
+    "chave": [
+      "batata",
+      "ovo",
+      "cebola"
+    ],
+    "opc": [
+      "salsinha",
+      "queijo",
+      "linguiça"
+    ],
+    "tags": [
+      "frigideira",
+      "salgado"
+    ],
+    "tempo": "35 min",
+    "porcoes": "3 porções",
+    "nivel": "Médio",
+    "ingredientes": [
+      "3 batatas médias",
+      "1 cebola média",
+      "5 ovos",
+      "4 colheres (sopa) de azeite ou óleo",
+      "sal a gosto",
+      "pimenta-do-reino a gosto",
+      "1 colher (sopa) de salsinha picada (opcional)"
+    ],
+    "passos": [
+      "Descasque as batatas e corte em fatias bem finas, de uns 3 mm. Corte a cebola em meias-luas finas.",
+      "Aqueça o azeite em uma frigideira antiaderente média em fogo médio-baixo.",
+      "Junte a batata e a cebola, tempere com sal, tampe e cozinhe por 15 a 18 minutos, mexendo de vez em quando, até a batata ficar macia sem dourar muito.",
+      "Em uma tigela grande, bata os ovos com uma pitada de sal e pimenta. Junte a batata e a cebola mornas e misture com cuidado.",
+      "Volte a mistura para a frigideira em fogo baixo, alise o topo e cozinhe por 5 a 6 minutos, até a base firmar e dourar.",
+      "Cubra a frigideira com um prato grande, vire a tortilha com cuidado (use luvas) e deslize de volta para a frigideira.",
+      "Cozinhe o outro lado por mais 3 a 4 minutos, até os ovos ficarem totalmente firmes por dentro.",
+      "Deixe descansar 5 minutos, polvilhe a salsinha e sirva em fatias, quente ou morna."
+    ],
+    "dica": "Fatias bem finas e fogo baixo deixam a batata macia sem queimar. Para virar com segurança, use um prato do tamanho da frigideira e faça o movimento sobre a pia.",
+    "produtos": [
+      {
+        "nome": "Frigideira antiaderente",
+        "nota": "Ajuda a tortilha a soltar inteira na hora de virar",
+        "busca": "frigideira antiaderente"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Solta as bordas sem riscar o fundo da frigideira",
+        "busca": "espatula de silicone"
+      },
+      {
+        "nome": "Tábua de corte",
+        "nota": "Apoio firme para fatiar a batata bem fininha",
+        "busca": "tabua de corte"
+      }
+    ]
   }
 ]
