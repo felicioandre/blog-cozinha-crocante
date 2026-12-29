@@ -4104,5 +4104,66 @@
         "busca": "tabua de corte"
       }
     ]
+  },
+  {
+    "slug": "batata-recheada-air-fryer",
+    "publicado": "2026-12-29",
+    "titulo": "Batata recheada com queijo e presunto na air fryer",
+    "resumo": "Casca crocante, miolo macio e recheio cremoso de queijo derretido: uma refeição completa feita quase sozinha na air fryer.",
+    "emoji": "🥔",
+    "cor": "#f3e3c3",
+    "chave": [
+      "batata",
+      "queijo",
+      "presunto"
+    ],
+    "opc": [
+      "requeijão",
+      "cebolinha",
+      "bacon"
+    ],
+    "tags": [
+      "airfryer",
+      "salgado"
+    ],
+    "tempo": "45 min",
+    "porcoes": "2 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "2 batatas inglesas grandes e lisas",
+      "1 colher (sopa) de azeite",
+      "sal a gosto",
+      "1 colher (sopa) de manteiga",
+      "4 fatias de presunto picado",
+      "1 xícara (chá) de queijo muçarela ralado",
+      "2 colheres (sopa) de requeijão",
+      "cebolinha picada a gosto"
+    ],
+    "passos": [
+      "Lave bem as batatas, seque e fure em vários pontos com um garfo. Pincele com azeite e salpique sal.",
+      "Pré-aqueça a air fryer a 200 °C por 3 minutos e asse as batatas por 30 a 35 minutos, virando na metade, até ficarem macias por dentro (espete um garfo para conferir).",
+      "Deixe amornar por 5 minutos e corte uma abertura no topo de cada batata. Com uma colher, retire parte do miolo, deixando uma parede de 1 cm.",
+      "Misture o miolo com a manteiga, o requeijão, o presunto, metade do queijo e sal a gosto.",
+      "Recheie as cascas, cubra com o restante do queijo e leve de volta à air fryer a 180 °C por 5 a 7 minutos, até o queijo derreter e dourar.",
+      "Finalize com a cebolinha e sirva quente."
+    ],
+    "dica": "Batatas de tamanho parecido assam no mesmo tempo. Se forem maiores, acrescente de 5 a 10 minutos na primeira etapa até o garfo entrar sem resistência.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Casca crocante sem precisar ligar o forno",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Pincel culinário",
+        "nota": "Espalha o azeite por igual na casca",
+        "busca": "pincel culinario"
+      },
+      {
+        "nome": "Pegador de cozinha",
+        "nota": "Vira as batatas quentes com segurança",
+        "busca": "pegador de cozinha"
+      }
+    ]
   }
 ]
