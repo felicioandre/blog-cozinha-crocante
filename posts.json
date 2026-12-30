@@ -4165,5 +4165,64 @@
         "busca": "pegador de cozinha"
       }
     ]
+  },
+  {
+    "slug": "cogumelos-salteados-ao-alho-frigideira",
+    "publicado": "2026-12-30",
+    "titulo": "Cogumelos salteados ao alho na frigideira",
+    "resumo": "Champignon dourado na manteiga com alho e salsinha: um acompanhamento (ou recheio de pão) pronto em 15 minutos.",
+    "emoji": "🍄",
+    "cor": "#efe3d3",
+    "chave": [
+      "champignon",
+      "alho"
+    ],
+    "opc": [
+      "manteiga",
+      "salsinha",
+      "shoyu"
+    ],
+    "tags": [
+      "frigideira",
+      "salgado"
+    ],
+    "tempo": "15 min",
+    "porcoes": "2 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "300 g de champignon fresco",
+      "1 colher (sopa) de manteiga",
+      "1 colher (sopa) de azeite",
+      "2 dentes de alho fatiados",
+      "1 colher (sopa) de shoyu",
+      "sal e pimenta-do-reino a gosto",
+      "salsinha picada a gosto"
+    ],
+    "passos": [
+      "Limpe os cogumelos com papel toalha úmido (sem lavar na água) e corte em fatias grossas.",
+      "Aqueça a frigideira em fogo médio-alto com o azeite e metade da manteiga.",
+      "Coloque os cogumelos sem amontoar e deixe dourar por 3 a 4 minutos sem mexer; vire e doure mais 3 minutos.",
+      "Junte o alho e a manteiga restante e mexa por 1 minuto, até perfumar sem queimar.",
+      "Desligue o fogo, acrescente o shoyu, a pimenta e a salsinha. Prove e acerte o sal só no final.",
+      "Sirva quente com arroz, carne, torradas ou como recheio de omelete."
+    ],
+    "dica": "Não amontoe os cogumelos: se a frigideira ficar cheia, eles soltam água e cozinham em vez de dourar. Se preciso, faça em duas levas.",
+    "produtos": [
+      {
+        "nome": "Frigideira antiaderente",
+        "nota": "Dora os cogumelos com pouca gordura",
+        "busca": "frigideira antiaderente"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Mexe sem riscar o fundo da frigideira",
+        "busca": "espatula de silicone"
+      },
+      {
+        "nome": "Tábua de corte",
+        "nota": "Para fatiar os cogumelos e o alho",
+        "busca": "tabua de corte"
+      }
+    ]
   }
 ]
