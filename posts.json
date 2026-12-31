@@ -4224,5 +4224,63 @@
         "busca": "tabua de corte"
       }
     ]
+  },
+  {
+    "slug": "doce-de-abobora-com-coco-frigideira",
+    "publicado": "2026-12-31",
+    "titulo": "Doce de abóbora com coco na frigideira",
+    "resumo": "Cubinhos de abóbora cozidos na calda de açúcar com cravo, canela e coco ralado: um doce caseiro de colher em meia hora.",
+    "emoji": "🎃",
+    "cor": "#fbe3c4",
+    "chave": [
+      "abóbora",
+      "açúcar"
+    ],
+    "opc": [
+      "coco ralado",
+      "canela",
+      "cravo"
+    ],
+    "tags": [
+      "frigideira",
+      "doce"
+    ],
+    "tempo": "30 min",
+    "porcoes": "4 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "500 g de abóbora (jerimum) sem casca, em cubos de 2 cm",
+      "1/2 xícara (chá) de açúcar",
+      "1/2 xícara (chá) de água",
+      "3 cravos-da-índia",
+      "1 pau de canela (ou 1 colher de chá de canela em pó)",
+      "3 colheres (sopa) de coco ralado"
+    ],
+    "passos": [
+      "Corte a abóbora em cubos pequenos e uniformes, para cozinharem por igual.",
+      "Na frigideira funda, misture a água, o açúcar, o cravo e a canela e leve ao fogo médio até o açúcar dissolver.",
+      "Junte a abóbora, tampe e cozinhe em fogo baixo por 15 a 20 minutos, mexendo de vez em quando com cuidado.",
+      "Destampe, amasse levemente alguns cubos com a espátula e cozinhe mais 5 minutos, até a calda ficar grossa.",
+      "Retire o cravo e o pau de canela, acrescente o coco ralado e misture.",
+      "Sirva morno ou gelado, puro ou com queijo minas fresco."
+    ],
+    "dica": "Quanto mais firme a abóbora, mais os cubinhos mantêm a forma. Se preferir um doce mais cremoso, amasse mais cubos no final.",
+    "produtos": [
+      {
+        "nome": "Frigideira funda",
+        "nota": "Cozinha a abóbora na calda sem derramar",
+        "busca": "frigideira funda"
+      },
+      {
+        "nome": "Espátula de silicone",
+        "nota": "Mexe sem desmanchar os cubos nem riscar o fundo",
+        "busca": "espatula de silicone"
+      },
+      {
+        "nome": "Tábua de corte",
+        "nota": "Para cortar a abóbora com segurança",
+        "busca": "tabua de corte"
+      }
+    ]
   }
 ]
