@@ -4282,5 +4282,63 @@
         "busca": "tabua de corte"
       }
     ]
+  },
+  {
+    "slug": "abacaxi-com-canela-air-fryer",
+    "publicado": "2027-01-01",
+    "titulo": "Abacaxi com canela na air fryer",
+    "resumo": "Fatias de abacaxi douradas na air fryer com açúcar mascavo e canela: sobremesa quente, caramelizada e pronta em 20 minutos.",
+    "emoji": "🍍",
+    "cor": "#fff3b8",
+    "chave": [
+      "abacaxi",
+      "açúcar mascavo|açúcar"
+    ],
+    "opc": [
+      "canela",
+      "manteiga",
+      "sorvete de creme"
+    ],
+    "tags": [
+      "airfryer",
+      "doce"
+    ],
+    "tempo": "20 min",
+    "porcoes": "4 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "1/2 abacaxi maduro, sem casca e sem o miolo duro",
+      "3 colheres (sopa) de açúcar mascavo (ou açúcar comum)",
+      "1 colher (chá) de canela em pó",
+      "1 colher (sopa) de manteiga derretida",
+      "Sorvete de creme, para servir (opcional)"
+    ],
+    "passos": [
+      "Corte o abacaxi em fatias de cerca de 1 cm de espessura, ou em meias-luas.",
+      "Misture o açúcar com a canela em um prato fundo.",
+      "Pincele as fatias com a manteiga derretida e passe-as na mistura de açúcar e canela, cobrindo os dois lados.",
+      "Pré-aqueça a air fryer a 200 °C por 3 minutos e forre a cesta com papel manteiga próprio para air fryer.",
+      "Disponha as fatias sem sobrepor e asse a 200 °C por 8 minutos.",
+      "Vire as fatias, asse mais 5 a 7 minutos, até dourarem e caramelizarem nas bordas.",
+      "Sirva quente, com uma bola de sorvete de creme se quiser."
+    ],
+    "dica": "Escolha um abacaxi bem maduro e doce: ele carameliza melhor e fica suculento. Se sobrar calda na cesta, regue as fatias na hora de servir.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Caramelizar o abacaxi sem sujeira nem óleo",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Papel manteiga para air fryer",
+        "nota": "Evita que o açúcar grude na cesta",
+        "busca": "papel manteiga para air fryer"
+      },
+      {
+        "nome": "Pincel culinário",
+        "nota": "Espalha a manteiga de forma uniforme",
+        "busca": "pincel culinario"
+      }
+    ]
   }
 ]
