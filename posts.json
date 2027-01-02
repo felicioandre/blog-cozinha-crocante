@@ -4340,5 +4340,67 @@
         "busca": "pincel culinario"
       }
     ]
+  },
+  {
+    "slug": "kafta-de-carne-air-fryer",
+    "publicado": "2027-01-02",
+    "titulo": "Kafta de carne na air fryer",
+    "resumo": "Espetinhos de carne moída com hortelã e cebola, dourados por fora e suculentos por dentro.",
+    "emoji": "🍢",
+    "cor": "#f6d9c4",
+    "chave": [
+      "carne moída",
+      "cebola",
+      "hortelã|salsinha",
+      "sal"
+    ],
+    "opc": [
+      "limão",
+      "pão sírio",
+      "iogurte natural"
+    ],
+    "tags": [
+      "airfryer",
+      "salgado"
+    ],
+    "tempo": "25 min",
+    "porcoes": "4 porções",
+    "nivel": "Fácil",
+    "ingredientes": [
+      "500 g de carne moída (patinho)",
+      "1/2 cebola ralada",
+      "2 colheres (sopa) de hortelã ou salsinha picada",
+      "1 dente de alho amassado",
+      "1 colher (chá) de sal",
+      "1/2 colher (chá) de pimenta-do-reino",
+      "1/2 colher (chá) de canela em pó (opcional)",
+      "Palitos de churrasco ou espetos de metal"
+    ],
+    "passos": [
+      "Misture todos os ingredientes com as mãos, só até a massa ficar homogênea.",
+      "Divida em 8 porções e modele cada uma em formato alongado ao redor do espeto, apertando bem.",
+      "Pré-aqueça a air fryer a 200 °C por 3 minutos.",
+      "Disponha as kaftas na cesta sem encostar umas nas outras e asse a 200 °C por 10 minutos.",
+      "Vire e asse mais 5 a 6 minutos, até dourar e atingir 71 °C no centro.",
+      "Deixe descansar 2 minutos e sirva com limão, pão sírio e iogurte."
+    ],
+    "dica": "Se usar palitos de madeira, deixe-os de molho em água por 15 minutos para não queimarem. Levar a massa por 20 minutos na geladeira ajuda a modelar.",
+    "produtos": [
+      {
+        "nome": "Air fryer",
+        "nota": "Doura a kafta sem fumaça e com pouca gordura",
+        "busca": "air fryer"
+      },
+      {
+        "nome": "Termômetro culinário",
+        "nota": "Para carne moída, o ponto seguro é 71 °C",
+        "busca": "termometro culinario"
+      },
+      {
+        "nome": "Ralador",
+        "nota": "Rala a cebola fina e deixa a massa mais macia",
+        "busca": "ralador"
+      }
+    ]
   }
 ]
